@@ -1,0 +1,8 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.conda*/
+.env
+.env.*
+*.key
+data/files/*.pdf
